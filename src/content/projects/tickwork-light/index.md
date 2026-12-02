@@ -6,7 +6,7 @@ category: 'Music'
 tags: ['audio', 'midi', 'sequencer', 'web', 'apple', 'typescript']
 demoUrl: 'https://lucarossid3v.github.io/tickwork-light'
 emoji: '🎛️'
-featured: true
+featured: false
 ---
 
 Tickwork Light is the web version of Tickwork, an audio and MIDI sequencer coming soon to the Apple ecosystem. It runs in the browser with a limited feature set, so you can try the core idea of Tickwork before the full app is released.
