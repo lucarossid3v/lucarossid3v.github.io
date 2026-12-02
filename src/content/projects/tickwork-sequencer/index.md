@@ -1,12 +1,18 @@
 ---
-title: 'Tickwork Sequencer'
-description: 'Harmonic MIDI step sequencer for iPad, iPhone and Mac, with an AUv3 MIDI plugin included. In public beta on TestFlight.'
+title: Tickwork Sequencer
+description: Harmonic MIDI step sequencer for iPad, iPhone and Mac, with an AUv3 MIDI plugin included. In public beta on TestFlight.
 date: 2026-12-02
-category: 'Music'
-tags: ['midi', 'sequencer', 'auv3', 'swift', 'swiftui', 'apple']
-demoUrl: 'https://redrats-ch.github.io/tickwork/'
-emoji: '🎹'
-featured: false
+category: Music
+tags:
+  - midi
+  - sequencer
+  - auv3
+  - swift
+  - swiftui
+  - apple
+demoUrl: https://redrats-ch.github.io/tickwork/
+emoji: 🎹
+featured: true
 ---
 
 Tickwork Sequencer is a harmonic MIDI step sequencer for iPad, iPhone and Mac. Steps store scale degrees, not pitches: change a chord and the bass, pad, arp and two leads move with it, out to your synths, drum machines and DAW.
