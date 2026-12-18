@@ -53,7 +53,7 @@ export const siteConfig: SiteConfig = {
     'A tech and programming blog by Luca Rossi: Laravel/PHP, Python, AI and LLM integration, DevOps and the craft of building software.',
   author: 'Luca Rossi',
   // Production domain (used for canonical SEO, OpenGraph, sitemap and RSS).
-  // Placeholder until the final domain is decided; override via the SITE_URL environment variable.
+  // GitHub Pages user site; override via the SITE_URL environment variable.
   siteUrl:
     (typeof process !== 'undefined' && process.env?.SITE_URL) ||
     (import.meta as any).env?.SITE_URL ||

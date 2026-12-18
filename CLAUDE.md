@@ -20,7 +20,7 @@ Astro 7 static blog. npm, Node >=22.12. Posts are written in English. Deploy tar
 
 ## Site identity
 Blog name `lucarossi.d3v` (author Luca Rossi, English, tech/programming). Identity, nav, socials and feature flags live in `src/config/site.ts`.
-- The domain is still a **placeholder** (`https://lucarossid3v.github.io`): update `site` in `astro.config.mjs`, the Sitemap line in `public/robots.txt`, the fallback in `src/config/site.ts` and `SITE_URL`. For GitHub Pages under `/<repo>/` also set `base`.
+- The production domain is `https://lucarossid3v.github.io` (keep `public/google*.html`: it verifies Search Console). If it ever changes, update `site` in `astro.config.mjs`, the Sitemap line in `public/robots.txt`, the fallback in `src/config/site.ts` and `SITE_URL`. For GitHub Pages under `/<repo>/` also set `base`.
 - Projects live in `src/content/projects/<slug>/index.md` (schema in `src/content.config.ts`); `featured: true` shows them on the homepage (max 2).
 - `/about` content is hardcoded in `src/pages/about.astro`; keep it professional-only (no phone, address or birth date).
 
