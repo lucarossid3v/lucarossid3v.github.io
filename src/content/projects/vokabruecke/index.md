@@ -1,6 +1,6 @@
 ---
 title: 'Vokabrücke'
-description: 'Free, open-source, content-agnostic vocabulary game for any language pair: generate your own packs with any AI and play them on your phone, with no account and no server.'
+description: 'Free, open-source, content-agnostic language-learning app for any language pair: generate your own packs with any AI and practise them on your phone, with no account and no server.'
 date: 2026-12-04
 category: 'Education'
 tags:
@@ -18,7 +18,7 @@ emoji: '🌉'
 featured: false
 ---
 
-Vokabrücke is a free, open-source vocabulary game for any pair of languages, made for the phone. There is no account and no server: your content and your progress stay on your device.
+Vokabrücke is a free, open-source language-learning app for any pair of languages, made for the phone. There is no account and no server: your content and your progress stay on your device.
 
 **Status:** the [demo](https://lucarossid3v.github.io/vokabruecke/) is online. The code is licensed under MIT, content and prompts under CC BY-SA 4.0.
 
